@@ -1,0 +1,98 @@
+name: Build e controllo del sito
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verifica se il sito è presente
+        id: site
+        run: |
+          if [ -f build_launch.py ]; then
+            echo "present=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "present=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::Il sito non è ancora nel repository: niente da controllare."
+          fi
+
+      - uses: actions/setup-python@v5
+        if: steps.site.outputs.present == 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Genera il sito
+        if: steps.site.outputs.present == 'true'
+        run: python build_launch.py
+
+      - name: Controlla pagine e link interni
+        if: steps.site.outputs.present == 'true'
+        run: |
+          python - <<'PY'
+          import os, sys
+          from html.parser import HTMLParser
+          from urllib.parse import urlsplit, unquote
+
+          root = "public-site"
+          for f in ("index.html", "en/index.html", "404.html", "sitemap.xml", "robots.txt"):
+              if not os.path.isfile(os.path.join(root, f)):
+                  sys.exit(f"Manca {f}")
+
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.found = []
+              def handle_starttag(self, tag, attrs):
+                  for k, v in attrs:
+                      if k in ("href", "src") and v:
+                          self.found.append(v)
+
+          broken, pages = set(), 0
+          for dp, _, files in os.walk(root):
+              for name in files:
+                  if not name.endswith(".html"):
+                      continue
+                  pages += 1
+                  path = os.path.join(dp, name)
+                  parser = Links()
+                  parser.feed(open(path, encoding="utf-8").read())
+                  for link in parser.found:
+                      u = urlsplit(link)
+                      if u.scheme or u.netloc or not u.path:
+                          continue
+                      target = unquote(u.path)
+                      base = root if target.startswith("/") else dp
+                      full = os.path.join(base, target.lstrip("/"))
+                      if os.path.isdir(full):
+                          full = os.path.join(full, "index.html")
+                      if not os.path.isfile(full):
+                          broken.add(f"{os.path.relpath(path, root)} -> {link}")
+
+          print(f"Pagine controllate: {pages}")
+          if broken:
+              print("\n".join(sorted(broken)))
+              sys.exit(f"{len(broken)} link interni rotti")
+          print("Nessun link interno rotto.")
+          PY
+
+      - name: Salva il sito generato
+        if: steps.site.outputs.present == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: public-site
+          path: public-site
+          retention-days: 7
