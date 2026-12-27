@@ -1,0 +1,7 @@
+public-site/
+pages-site/
+ref/
+anteprime*/
+*.zip
+__pycache__/
+*.backup*

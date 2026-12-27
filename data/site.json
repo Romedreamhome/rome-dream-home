@@ -1,0 +1,27 @@
+{
+  "domain": "https://www.romedreamhome.it",
+  "brand": "Rome Dream Home",
+  "contacts": {
+    "phone": "+39 331 278 6108",
+    "phoneTel": "+393312786108",
+    "whatsapp": "393312786108",
+    "support": "+39 352 282 7301",
+    "supportTel": "+393522827301",
+    "email": "romedreamhome@gmail.com",
+    "instagram": "https://www.instagram.com/romedreamhome/",
+    "instagramHandle": "@romedreamhome"
+  },
+  "legal": {
+    "companyName": "",
+    "vatNumber": "",
+    "note": "Compilare ragione sociale e Partita IVA: compaiono nel footer e nella pagina privacy solo quando sono valorizzati."
+  },
+  "smartpms": {
+    "enabled": false,
+    "bookingEngineUrl": "",
+    "widgetHtml": "",
+    "propertyIds": {},
+    "note": "Quando enabled=true, al posto della richiesta di disponibilità viene mostrato il widget (widgetHtml) o il link al booking engine (bookingEngineUrl, con propertyIds per appartamento)."
+  },
+  "showHiddenApartments": false
+}

@@ -1,0 +1,574 @@
+{
+ "babuino": {
+  "living-bedroom": {
+   "it": "Camera luminosa con busto classico",
+   "en": "Bright bedroom with classical bust"
+  },
+  "bedroom": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  },
+  "dining": {
+   "it": "Zona pranzo e corridoio",
+   "en": "Dining area and hallway"
+  },
+  "bedroom-hall": {
+   "it": "Camera e corridoio",
+   "en": "Bedroom and corridor"
+  },
+  "room-detail": {
+   "it": "Dettagli della camera",
+   "en": "Room details"
+  }
+ },
+ "bigbufalo": {
+  "dining": {
+   "it": "Soggiorno",
+   "en": "Living room"
+  },
+  "living-billiard": {
+   "it": "Soggiorno",
+   "en": "Living room"
+  },
+  "bedroom-1": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  },
+  "bedroom-2": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  },
+  "bedroom-3": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  },
+  "bedroom-4": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  },
+  "bedroom-5": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  },
+  "terrace": {
+   "it": "Terrazza",
+   "en": "Terrace"
+  }
+ },
+ "borgo": {
+  "living": {
+   "it": "Soggiorno e zona pranzo",
+   "en": "Living and dining area"
+  },
+  "sofa": {
+   "it": "Il divano",
+   "en": "The sofa"
+  },
+  "bedroom-1": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  },
+  "bedroom-2": {
+   "it": "Camera con letto matrimoniale e singolo",
+   "en": "Bedroom with double and single bed"
+  },
+  "bedroom-2b": {
+   "it": "Angolo lettura",
+   "en": "Reading corner"
+  },
+  "hallway": {
+   "it": "Il corridoio",
+   "en": "The hallway"
+  }
+ },
+ "bufalino": {
+  "living-1": {
+   "it": "Soggiorno",
+   "en": "Living room"
+  },
+  "living-2": {
+   "it": "Soggiorno",
+   "en": "Living room"
+  },
+  "living-3": {
+   "it": "Soggiorno",
+   "en": "Living room"
+  },
+  "dining": {
+   "it": "Soggiorno",
+   "en": "Living room"
+  },
+  "bedroom-1": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  },
+  "bedroom-2": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  },
+  "bedroom-3": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  },
+  "view": {
+   "it": "Vista",
+   "en": "View"
+  }
+ },
+ "bufalo": {
+  "living-1": {
+   "it": "Soggiorno",
+   "en": "Living room"
+  },
+  "living-billiard": {
+   "it": "Soggiorno",
+   "en": "Living room"
+  },
+  "living-pingpong": {
+   "it": "Soggiorno",
+   "en": "Living room"
+  },
+  "dining": {
+   "it": "Soggiorno",
+   "en": "Living room"
+  },
+  "bedroom-1": {
+   "it": "Camera da letto",
+   "en": "Bedroom"
+  },
+  "bedroom-1b": {
+   "it": "Camera da letto",
+   "en": "Bedroom"
+  },
+  "bedroom-2": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  },
+  "bedroom-2b": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  }
+ },
+ "catone": {
+  "living": {
+   "it": "Soggiorno con pianoforte",
+   "en": "Living room with piano"
+  },
+  "bedroom-1": {
+   "it": "Camera 1 – letto matrimoniale",
+   "en": "Bedroom 1 – double bed"
+  },
+  "bedroom-1b": {
+   "it": "Camera 1 – il divano",
+   "en": "Bedroom 1 – the sofa"
+  },
+  "bedroom-2": {
+   "it": "Camera 2",
+   "en": "Bedroom 2"
+  },
+  "bedroom-3": {
+   "it": "Camera 3 – letto matrimoniale e singolo",
+   "en": "Bedroom 3 – double and single bed"
+  },
+  "hallway": {
+   "it": "Il corridoio",
+   "en": "The hallway"
+  }
+ },
+ "crystal": {
+  "living-1": {
+   "it": "Soggiorno",
+   "en": "Living room"
+  },
+  "living-2": {
+   "it": "Soggiorno",
+   "en": "Living room"
+  },
+  "living-3": {
+   "it": "Soggiorno",
+   "en": "Living room"
+  },
+  "living-4": {
+   "it": "Soggiorno",
+   "en": "Living room"
+  },
+  "bedroom-1": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  },
+  "bedroom-2": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  },
+  "bedroom-3": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  },
+  "bedroom-4": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  }
+ },
+ "frezza": {
+  "living-1": {
+   "it": "Soggiorno",
+   "en": "Living room"
+  },
+  "living-2": {
+   "it": "Il salotto",
+   "en": "The lounge"
+  },
+  "bedroom-1": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  },
+  "living-3": {
+   "it": "Un angolo del soggiorno",
+   "en": "Living room detail"
+  },
+  "bedroom-2": {
+   "it": "La camera da letto",
+   "en": "The bedroom"
+  },
+  "bedroom-3": {
+   "it": "La camera da letto",
+   "en": "The bedroom"
+  },
+  "hallway": {
+   "it": "Ingresso",
+   "en": "Entrance"
+  },
+  "street": {
+   "it": "Via della Frezza",
+   "en": "Via della Frezza"
+  }
+ },
+ "giuliana": {
+  "living": {
+   "it": "Soggiorno con divano letto",
+   "en": "Living room with sofa bed"
+  },
+  "living-2": {
+   "it": "Soggiorno – la libreria blu e la TV",
+   "en": "Living room – the blue bookcase and TV"
+  },
+  "living-3": {
+   "it": "Il soggiorno",
+   "en": "The living room"
+  },
+  "living-4": {
+   "it": "Soggiorno – luminoso e spazioso",
+   "en": "Living room – bright and spacious"
+  },
+  "dining": {
+   "it": "Zona pranzo",
+   "en": "Dining area"
+  },
+  "dining-2": {
+   "it": "Zona pranzo e soggiorno",
+   "en": "Dining area and living room"
+  },
+  "bedroom": {
+   "it": "Camera da letto – letto matrimoniale",
+   "en": "Bedroom – double bed"
+  },
+  "bedroom-2": {
+   "it": "Camera da letto con armadio e TV",
+   "en": "Bedroom with wardrobe and TV"
+  },
+  "bedroom-3": {
+   "it": "La camera da letto",
+   "en": "The bedroom"
+  },
+  "hallway": {
+   "it": "Il corridoio",
+   "en": "The hallway"
+  }
+ },
+ "giuliocesare": {
+  "living-1": {
+   "it": "Soggiorno",
+   "en": "Living room"
+  },
+  "living-2": {
+   "it": "Soggiorno",
+   "en": "Living room"
+  },
+  "dining": {
+   "it": "Soggiorno",
+   "en": "Living room"
+  },
+  "bedroom-1": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  },
+  "bedroom-2": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  },
+  "view": {
+   "it": "Vista",
+   "en": "View"
+  }
+ },
+ "lavatore": {
+  "living-1": {
+   "it": "Soggiorno",
+   "en": "Living room"
+  },
+  "dining": {
+   "it": "Zona pranzo",
+   "en": "Dining area"
+  },
+  "bedroom-1": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  },
+  "bedroom-2": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  },
+  "bedroom-3": {
+   "it": "Seconda camera",
+   "en": "Second bedroom"
+  },
+  "palazzo": {
+   "it": "Il palazzo",
+   "en": "The palazzo"
+  },
+  "street": {
+   "it": "Via del Lavatore",
+   "en": "Via del Lavatore"
+  }
+ },
+ "navona": {
+  "living-1": {
+   "it": "Soggiorno",
+   "en": "Living room"
+  },
+  "billiard": {
+   "it": "Biliardo",
+   "en": "Billiard table"
+  },
+  "dining": {
+   "it": "Zona pranzo",
+   "en": "Dining area"
+  },
+  "bedroom-1": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  },
+  "bedroom-2": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  },
+  "bedroom-3": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  },
+  "bedroom-4": {
+   "it": "Camera con letti singoli",
+   "en": "Twin bedroom"
+  },
+  "hallway": {
+   "it": "Corridoio",
+   "en": "Hallway"
+  },
+  "street": {
+   "it": "Vicolo della Palomba",
+   "en": "Vicolo della Palomba"
+  }
+ },
+ "newvatican": {
+  "living": {
+   "it": "Soggiorno con divano letto",
+   "en": "Living room with sofa bed"
+  },
+  "living-2": {
+   "it": "Il soggiorno",
+   "en": "The living room"
+  },
+  "living-3": {
+   "it": "Soggiorno – angolo TV",
+   "en": "Living room – TV corner"
+  },
+  "living-bedroom": {
+   "it": "Dal soggiorno alla camera",
+   "en": "From the living room to the bedroom"
+  },
+  "dining": {
+   "it": "Zona pranzo",
+   "en": "Dining area"
+  },
+  "bedroom": {
+   "it": "Camera da letto – letto matrimoniale",
+   "en": "Bedroom – double bed"
+  },
+  "bedroom-2": {
+   "it": "La camera da letto",
+   "en": "The bedroom"
+  },
+  "bedroom-3": {
+   "it": "Camera da letto con TV",
+   "en": "Bedroom with TV"
+  },
+  "hallway": {
+   "it": "Il corridoio d’ingresso",
+   "en": "The entrance hallway"
+  },
+  "hallway-2": {
+   "it": "Il corridoio",
+   "en": "The hallway"
+  }
+ },
+ "pontemilvio": {
+  "living": {
+   "it": "Il soggiorno",
+   "en": "The living room"
+  },
+  "living-2": {
+   "it": "Soggiorno con vista sulla camera",
+   "en": "Living room with a view of the bedroom"
+  },
+  "dining": {
+   "it": "Il tavolo da pranzo",
+   "en": "The dining table"
+  },
+  "bedroom-1": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  },
+  "bedroom-2": {
+   "it": "Seconda camera matrimoniale",
+   "en": "Second double bedroom"
+  },
+  "hallway": {
+   "it": "L’ingresso",
+   "en": "The entrance"
+  }
+ },
+ "ripetta": {
+  "living-1": {
+   "it": "Soggiorno",
+   "en": "Living room"
+  },
+  "living-2": {
+   "it": "Il salotto sotto il soppalco",
+   "en": "Lounge under the loft"
+  },
+  "dining": {
+   "it": "Zona pranzo",
+   "en": "Dining area"
+  },
+  "bedroom-1": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  },
+  "bedroom-2": {
+   "it": "Seconda camera",
+   "en": "Second bedroom"
+  },
+  "loft": {
+   "it": "Camera con soppalco",
+   "en": "Bedroom with loft"
+  },
+  "courtyard": {
+   "it": "Il cortile",
+   "en": "The courtyard"
+  },
+  "street": {
+   "it": "Via di Ripetta",
+   "en": "Via di Ripetta"
+  }
+ },
+ "ripettabrown": {
+  "living-1": {
+   "it": "Soggiorno con soppalco",
+   "en": "Living room with the loft"
+  },
+  "living-2": {
+   "it": "Il divano",
+   "en": "The sofa"
+  },
+  "loft": {
+   "it": "Il soppalco in legno",
+   "en": "The wooden loft"
+  },
+  "living-3": {
+   "it": "Il portone ad arco",
+   "en": "The arched door"
+  },
+  "loft-bed": {
+   "it": "Camera da letto",
+   "en": "Bedroom"
+  },
+  "courtyard": {
+   "it": "Il cortile",
+   "en": "The courtyard"
+  },
+  "street": {
+   "it": "Via di Ripetta",
+   "en": "Via di Ripetta"
+  }
+ },
+ "ripettawhite": {
+  "living-1": {
+   "it": "Soggiorno",
+   "en": "Living room"
+  },
+  "living-2": {
+   "it": "Il soggiorno e l’arco",
+   "en": "Living room and arch"
+  },
+  "dining": {
+   "it": "Zona pranzo",
+   "en": "Dining area"
+  },
+  "bedroom-1": {
+   "it": "Camera con il muro antico",
+   "en": "Bedroom with the ancient wall"
+  },
+  "bedroom-2": {
+   "it": "Camera da letto",
+   "en": "Bedroom"
+  },
+  "floor": {
+   "it": "Dettagli della camera",
+   "en": "Bedroom details"
+  },
+  "street": {
+   "it": "Via di Ripetta",
+   "en": "Via di Ripetta"
+  }
+ },
+ "shabby": {
+  "living-1": {
+   "it": "Soggiorno",
+   "en": "Living room"
+  },
+  "living-2": {
+   "it": "Soggiorno",
+   "en": "Living room"
+  },
+  "living-3": {
+   "it": "Soggiorno",
+   "en": "Living room"
+  },
+  "bedroom-1": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  },
+  "bedroom-2": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  },
+  "bedroom-3": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  },
+  "bedroom-4": {
+   "it": "Camera matrimoniale",
+   "en": "Double bedroom"
+  }
+ }
+}
