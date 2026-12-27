@@ -50,7 +50,7 @@ T = {
   the_apt="L’appartamento", services="Servizi", location="Posizione", rome="Roma", zone_of="zona",
   guests="ospiti", guests_l="Ospiti", room="camera", rooms="camere", Room="Camera", Rooms="Camere",
   bath="bagno", baths="bagni", Bath="Bagno", Baths="Bagni", beds="Letti",
-  book="Prenota", avail_h="Richiedi disponibilità",
+  book="Prenota", book_now="Prenota", avail_h="Richiedi disponibilità",
   avail_p="Scriveteci le date del soggiorno e il numero di ospiti: vi rispondiamo con disponibilità e condizioni.",
   avail_wa="Chiedi su WhatsApp", avail_mail="Chiedi via email",
   wa_apt="Buongiorno, vorrei sapere la disponibilità dell’appartamento {name} a Roma. Date: ___ · Ospiti: ___",
@@ -91,7 +91,7 @@ T = {
   the_apt="The apartment", services="Amenities", location="Location", rome="Rome", zone_of="",
   guests="guests", guests_l="Guests", room="bedroom", rooms="bedrooms", Room="Bedroom", Rooms="Bedrooms",
   bath="bathroom", baths="bathrooms", Bath="Bathroom", Baths="Bathrooms", beds="Beds",
-  book="Book", avail_h="Request availability",
+  book="Book", book_now="Book now", avail_h="Request availability",
   avail_p="Send us your dates and the number of guests: we will reply with availability and conditions.",
   avail_wa="Ask on WhatsApp", avail_mail="Ask by email",
   wa_apt="Hello, I would like to know the availability of the {name} apartment in Rome. Dates: ___ · Guests: ___",
@@ -239,6 +239,7 @@ def header(lang, current, alt_path):
     <div class="hd-right">
       <a class="pill lang" href="{alt_path}" hreflang="{other(lang)}" lang="{other(lang)}" aria-label="{t['lang_label']}"><span class="l-cur">{lang.upper()}</span><span class="l-sep">·</span><span class="l-alt">{other(lang).upper()}</span></a>
       <a class="pill" href="{wa_link()}" target="_blank" rel="noopener">{icon('chat')}<span>WhatsApp</span></a>
+      <a class="btn btn-gold hd-book" href="{p['list']}">{t['book_now']}</a>
       <button class="burger" aria-label="{t['menu']}" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -272,7 +273,7 @@ def legal_line():
 def footer(lang):
     t = T[lang]; p = paths(lang)
     return f"""<footer class="footer bx arcade-t">
-  <img class="f-sky" src="/assets/img/skyline-white.webp" alt="" width="915" height="238" loading="lazy" />
+  <img class="f-logo" src="/assets/img/logo-white.webp" alt="Rome Dream Home" width="915" height="608" loading="lazy" />
   <p class="f-tag">Your home in the Eternal City</p>
   <div class="f-links">
     <a href="tel:{C['phoneTel']}" aria-label="{t['phone']}">{icon('phone')}</a>
@@ -307,6 +308,16 @@ def meta_bits(a, lang):
     if a.get("bathrooms"): bits.append(("sparkles", f"{a['bathrooms']} " + (t["bath"] if a["bathrooms"] == 1 else t["baths"])))
     return bits
 
+def smartness_url(a):
+    return ((a.get("booking") or {}).get("smartnessUrl") or "").strip()
+
+def book_href(a, lang):
+    """Prenota di un appartamento: calendario Smartness quando configurato, altrimenti richiesta disponibilità (#prenota)."""
+    u = smartness_url(a)
+    if u:
+        return u, ' target="_blank" rel="noopener"'
+    return paths(lang)["apt"].format(s=a["slug"]) + "#prenota", ""
+
 def card(a, lang):
     t = T[lang]; p = paths(lang)
     if a.get("placeholder"):
@@ -318,11 +329,14 @@ def card(a, lang):
     src = f"/assets/img/apt/{a['wb']}/{ph['name']}"
     meta = "".join(f"<span>{icon(i)}{E(x)}</span>" for i, x in meta_bits(a, lang))
     st = street_of(a)
-    return f"""<a class="card" data-zone="{a['zone']}" href="{p['apt'].format(s=a['slug'])}">
-  <div class="card-img"><img src="{src}-sm.webp" srcset="{src}-sm.webp 800w, {src}.webp 1400w" sizes="(max-width:760px) 92vw, (max-width:1024px) 46vw, 380px" alt="{E(ph[lang])}" loading="lazy" /><span class="card-zone">{E(ZONES[lang][a['zone']])}</span></div>
-  <div class="card-body"><h3>{E(a['name'])}</h3><p class="card-street">{icon('pin')}{E(st)}</p>
-  <p class="card-meta">{meta}</p></div>
-</a>"""
+    href, extra = book_href(a, lang)
+    url = p['apt'].format(s=a['slug'])
+    return f"""<div class="card" data-zone="{a['zone']}">
+  <a class="card-link" href="{url}" aria-label="{E(a['name'])}"><div class="card-img"><img src="{src}-sm.webp" srcset="{src}-sm.webp 800w, {src}.webp 1400w" sizes="(max-width:760px) 92vw, (max-width:1024px) 46vw, 380px" alt="{E(ph[lang])}" loading="lazy" /><span class="card-zone">{E(ZONES[lang][a['zone']])}</span></div></a>
+  <div class="card-body"><h3><a href="{url}">{E(a['name'])}</a></h3><p class="card-street">{icon('pin')}{E(st)}</p>
+  <p class="card-meta">{meta}</p>
+  <a class="btn btn-b card-book" href="{E(href)}"{extra} data-booking-slot="{a['slug']}" aria-label="{t['book_now']} · {E(a['name'])}">{t['book_now']}</a></div>
+</div>"""
 
 def by_slug(s):
     return next(a for a in ALL if a["slug"] == s)
@@ -541,7 +555,7 @@ def apartment(a, lang):
       <h1>{E(a['name'])}</h1>
       <p class="apt-addr">{icon('pin')}{E(addr)}</p>
     </div>
-    <a class="btn btn-b" href="#prenota">{t['request']}</a>
+    <a class="btn btn-gold apt-book" href="{E(book_href(a, lang)[0])}"{book_href(a, lang)[1]} data-booking-slot="{a['slug']}">{t['book_now']}</a>
   </div>
   <div class="gal">{gal}</div>
   {f'<div class="gal-strip">{strip}</div>' if strip else ''}

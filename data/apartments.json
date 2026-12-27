@@ -54,7 +54,11 @@
         "Dishwasher",
         "Equipped kitchen",
         "Coffee machine"
-      ]
+      ],
+      "booking": {
+        "smartnessUrl": "",
+        "note": "Link al calendario Smartness (SmartPMS) di questo appartamento, con prezzi e disponibilità. Quando è compilato, i pulsanti Prenota dell'appartamento (scheda e pagina) portano lì; finché è vuoto portano alla richiesta di disponibilità."
+      }
     },
     {
       "slug": "babuino",
@@ -100,7 +104,11 @@
         "Microwave",
         "Coffee maker",
         "Dishwasher"
-      ]
+      ],
+      "booking": {
+        "smartnessUrl": "",
+        "note": "Link al calendario Smartness (SmartPMS) di questo appartamento, con prezzi e disponibilità. Quando è compilato, i pulsanti Prenota dell'appartamento (scheda e pagina) portano lì; finché è vuoto portano alla richiesta di disponibilità."
+      }
     },
     {
       "slug": "big-bufalo",
@@ -146,7 +154,11 @@
         "Washing machine",
         "Dining table",
         "Coffee maker"
-      ]
+      ],
+      "booking": {
+        "smartnessUrl": "",
+        "note": "Link al calendario Smartness (SmartPMS) di questo appartamento, con prezzi e disponibilità. Quando è compilato, i pulsanti Prenota dell'appartamento (scheda e pagina) portano lì; finché è vuoto portano alla richiesta di disponibilità."
+      }
     },
     {
       "slug": "borgo",
@@ -192,7 +204,11 @@
         "Coffee machine",
         "Dining table",
         "Hair dryer"
-      ]
+      ],
+      "booking": {
+        "smartnessUrl": "",
+        "note": "Link al calendario Smartness (SmartPMS) di questo appartamento, con prezzi e disponibilità. Quando è compilato, i pulsanti Prenota dell'appartamento (scheda e pagina) portano lì; finché è vuoto portano alla richiesta di disponibilità."
+      }
     },
     {
       "slug": "bufalino",
@@ -232,7 +248,11 @@
         "Kitchen",
         "Espresso machine",
         "Hair dryer"
-      ]
+      ],
+      "booking": {
+        "smartnessUrl": "",
+        "note": "Link al calendario Smartness (SmartPMS) di questo appartamento, con prezzi e disponibilità. Quando è compilato, i pulsanti Prenota dell'appartamento (scheda e pagina) portano lì; finché è vuoto portano alla richiesta di disponibilità."
+      }
     },
     {
       "slug": "spanish-square",
@@ -276,7 +296,11 @@
         "Washing machine",
         "Eat-in kitchen",
         "Coffee maker"
-      ]
+      ],
+      "booking": {
+        "smartnessUrl": "",
+        "note": "Link al calendario Smartness (SmartPMS) di questo appartamento, con prezzi e disponibilità. Quando è compilato, i pulsanti Prenota dell'appartamento (scheda e pagina) portano lì; finché è vuoto portano alla richiesta di disponibilità."
+      }
     },
     {
       "slug": "catone",
@@ -322,7 +346,11 @@
         "Washing machine",
         "Dishwasher",
         "Coffee machine"
-      ]
+      ],
+      "booking": {
+        "smartnessUrl": "",
+        "note": "Link al calendario Smartness (SmartPMS) di questo appartamento, con prezzi e disponibilità. Quando è compilato, i pulsanti Prenota dell'appartamento (scheda e pagina) portano lì; finché è vuoto portano alla richiesta di disponibilità."
+      }
     },
     {
       "slug": "crystal-trevi",
@@ -364,7 +392,11 @@
         "Heating",
         "Washing machine",
         "Coffee machine"
-      ]
+      ],
+      "booking": {
+        "smartnessUrl": "",
+        "note": "Link al calendario Smartness (SmartPMS) di questo appartamento, con prezzi e disponibilità. Quando è compilato, i pulsanti Prenota dell'appartamento (scheda e pagina) portano lì; finché è vuoto portano alla richiesta di disponibilità."
+      }
     },
     {
       "slug": "via-della-frezza",
@@ -404,7 +436,11 @@
         "Heating",
         "Dishwasher",
         "Espresso machine"
-      ]
+      ],
+      "booking": {
+        "smartnessUrl": "",
+        "note": "Link al calendario Smartness (SmartPMS) di questo appartamento, con prezzi e disponibilità. Quando è compilato, i pulsanti Prenota dell'appartamento (scheda e pagina) portano lì; finché è vuoto portano alla richiesta di disponibilità."
+      }
     },
     {
       "slug": "vatican-luxury",
@@ -448,7 +484,11 @@
         "Dishwasher",
         "Equipped kitchen",
         "Espresso machine"
-      ]
+      ],
+      "booking": {
+        "smartnessUrl": "",
+        "note": "Link al calendario Smartness (SmartPMS) di questo appartamento, con prezzi e disponibilità. Quando è compilato, i pulsanti Prenota dell'appartamento (scheda e pagina) portano lì; finché è vuoto portano alla richiesta di disponibilità."
+      }
     },
     {
       "slug": "giulio-cesare",
@@ -488,7 +528,11 @@
         "City view",
         "Pet friendly",
         "Equipped kitchen"
-      ]
+      ],
+      "booking": {
+        "smartnessUrl": "",
+        "note": "Link al calendario Smartness (SmartPMS) di questo appartamento, con prezzi e disponibilità. Quando è compilato, i pulsanti Prenota dell'appartamento (scheda e pagina) portano lì; finché è vuoto portano alla richiesta di disponibilità."
+      }
     },
     {
       "slug": "trevi-fountain",
@@ -526,7 +570,11 @@
         "Air conditioning",
         "Heating",
         "Nespresso coffee machine"
-      ]
+      ],
+      "booking": {
+        "smartnessUrl": "",
+        "note": "Link al calendario Smartness (SmartPMS) di questo appartamento, con prezzi e disponibilità. Quando è compilato, i pulsanti Prenota dell'appartamento (scheda e pagina) portano lì; finché è vuoto portano alla richiesta di disponibilità."
+      }
     },
     {
       "slug": "new-vatican",
@@ -574,7 +622,11 @@
         "Espresso machine & kettle",
         "Dining table",
         "Bed linen"
-      ]
+      ],
+      "booking": {
+        "smartnessUrl": "",
+        "note": "Link al calendario Smartness (SmartPMS) di questo appartamento, con prezzi e disponibilità. Quando è compilato, i pulsanti Prenota dell'appartamento (scheda e pagina) portano lì; finché è vuoto portano alla richiesta di disponibilità."
+      }
     },
     {
       "slug": "ponte-milvio",
@@ -616,7 +668,11 @@
         "Washing machine",
         "Kitchen with induction hob and dishwasher",
         "Espresso machine"
-      ]
+      ],
+      "booking": {
+        "smartnessUrl": "",
+        "note": "Link al calendario Smartness (SmartPMS) di questo appartamento, con prezzi e disponibilità. Quando è compilato, i pulsanti Prenota dell'appartamento (scheda e pagina) portano lì; finché è vuoto portano alla richiesta di disponibilità."
+      }
     },
     {
       "slug": "campo-marzio",
@@ -658,7 +714,11 @@
         "Induction hob",
         "Espresso machine",
         "Dining table"
-      ]
+      ],
+      "booking": {
+        "smartnessUrl": "",
+        "note": "Link al calendario Smartness (SmartPMS) di questo appartamento, con prezzi e disponibilità. Quando è compilato, i pulsanti Prenota dell'appartamento (scheda e pagina) portano lì; finché è vuoto portano alla richiesta di disponibilità."
+      }
     },
     {
       "slug": "shabby",
@@ -700,7 +760,11 @@
         "Heating",
         "Washing machine",
         "Coffee machine"
-      ]
+      ],
+      "booking": {
+        "smartnessUrl": "",
+        "note": "Link al calendario Smartness (SmartPMS) di questo appartamento, con prezzi e disponibilità. Quando è compilato, i pulsanti Prenota dell'appartamento (scheda e pagina) portano lì; finché è vuoto portano alla richiesta di disponibilità."
+      }
     },
     {
       "slug": "trastevere",
@@ -730,7 +794,11 @@
         "Air conditioning",
         "Equipped kitchen",
         "TV"
-      ]
+      ],
+      "booking": {
+        "smartnessUrl": "",
+        "note": "Link al calendario Smartness (SmartPMS) di questo appartamento, con prezzi e disponibilità. Quando è compilato, i pulsanti Prenota dell'appartamento (scheda e pagina) portano lì; finché è vuoto portano alla richiesta di disponibilità."
+      }
     },
     {
       "slug": "appartamento-18",
@@ -742,7 +810,11 @@
       "desc": "Nome, foto e descrizione del diciottesimo appartamento da inserire.",
       "amenities": [],
       "hidden": true,
-      "cin": null
+      "cin": null,
+      "booking": {
+        "smartnessUrl": "",
+        "note": "Link al calendario Smartness (SmartPMS) di questo appartamento, con prezzi e disponibilità. Quando è compilato, i pulsanti Prenota dell'appartamento (scheda e pagina) portano lì; finché è vuoto portano alla richiesta di disponibilità."
+      }
     }
   ],
   "zones_en": {
