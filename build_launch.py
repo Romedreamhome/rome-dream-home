@@ -240,7 +240,6 @@ def header(lang, current, alt_path):
     <div class="hd-right">
       <a class="pill lang" href="{alt_path}" hreflang="{other(lang)}" lang="{other(lang)}" aria-label="{t['lang_label']}"><span class="l-cur">{lang.upper()}</span><span class="l-sep">·</span><span class="l-alt">{other(lang).upper()}</span></a>
       <a class="pill" href="{wa_link()}" target="_blank" rel="noopener">{icon('chat')}<span>WhatsApp</span></a>
-      <a class="btn btn-gold hd-book" href="{p['list']}">{t['book_now']}</a>
       <button class="burger" aria-label="{t['menu']}" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
     </div>
   </div>
