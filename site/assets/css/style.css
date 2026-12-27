@@ -346,3 +346,23 @@ h1.eyebrow { font-weight: 400; }
   .hd-logo img { height: 50px; }
   .nav a.nav-book { padding: 0 16px; }
 }
+
+/* ---- Pulsanti Prenota / Book now: giallo con testo rosso ---- */
+.btn.nav-book, .btn.card-book, .btn.apt-book,
+.nav a.nav-book {
+  background: #FFD400;
+  color: #8E0000;
+  border: 1px solid #E6BE00;
+  font-weight: 600;
+}
+.btn.nav-book:hover, .btn.card-book:hover, .btn.apt-book:hover,
+.nav a.nav-book:hover {
+  background: #F2C200;
+  color: #6E0000;
+  border-color: #D9B200;
+}
+.btn.nav-book:focus-visible, .btn.card-book:focus-visible, .btn.apt-book:focus-visible {
+  outline: 3px solid #8E0000;
+  outline-offset: 3px;
+}
+.btn.nav-book:active, .btn.card-book:active, .btn.apt-book:active { background: #E6B800; color: #6E0000; }
