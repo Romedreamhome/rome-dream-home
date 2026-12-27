@@ -331,3 +331,18 @@ h1.eyebrow { font-weight: 400; }
   .hd-logo img { height: 42px; }
   .hd-book { padding: 0 11px; }
 }
+
+/* ---- Prenota accanto a Contatti nel menu ---- */
+.nav a.nav-book { min-height: 40px; padding: 0 20px; font-size: 12px; letter-spacing: .18em; color: var(--b-deep); border-bottom: 0; }
+.nav a.nav-book:hover { color: var(--b-deep); border-bottom: 0; }
+@media (min-width: 761px) { .hd-right .hd-book { display: none; } }
+@media (max-width: 760px) {
+  .nav a.nav-book { width: auto; min-height: 44px; margin: 12px auto 6px; padding: 0 30px; }
+}
+@media (min-width: 761px) and (max-width: 900px) {
+  .hd-in { gap: 12px; }
+  .nav { gap: 18px; }
+  .hd-right { gap: 8px; }
+  .hd-logo img { height: 50px; }
+  .nav a.nav-book { padding: 0 16px; }
+}

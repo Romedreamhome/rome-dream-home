@@ -235,6 +235,7 @@ def header(lang, current, alt_path):
       <a href="{p['list']}"{cur('list')}>{t['nav_list']}</a>
       <a href="{p['list']}#zone">{t['nav_zones']}</a>
       <a href="{p['home']}#contatti">{t['nav_contact']}</a>
+      <a class="btn btn-gold nav-book" href="{p['list']}">{t['book_now']}</a>
     </nav>
     <div class="hd-right">
       <a class="pill lang" href="{alt_path}" hreflang="{other(lang)}" lang="{other(lang)}" aria-label="{t['lang_label']}"><span class="l-cur">{lang.upper()}</span><span class="l-sep">·</span><span class="l-alt">{other(lang).upper()}</span></a>
